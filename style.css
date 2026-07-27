@@ -1,0 +1,282 @@
+html {
+    scroll-behavior: smooth;
+}
+.brand-title {
+            font-weight: 600;
+            color: #1b5e20;
+            font-size: 18px;
+        }
+        .brand-subtitle {
+            font-size: 13px;
+            color: #6c757d;
+        }
+        .btn-masuk {
+            background-color: #2e7d32;
+            color: #fff;
+        }
+        .btn-masuk:hover {
+            background-color: #08350b;
+            color: #fff;
+        }
+        /* Hero Section Container */
+.hero {
+    background-color: #2d7a32; /* Warna hijau sesuai gambar */
+    height: 400px; /* Sesuaikan ketinggiannya */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Typography */
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Buttons Styling */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 12px 25px;
+    border-radius: 8px; /* Membuat sudut tumpul */
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Tombol Putih (Daftar Sekarang) */
+.btn-primary {
+    background-color: white;
+    color: #2d7a32;
+}
+
+.btn-primary:hover {
+    background-color: #f0f0f0;
+}
+
+/* Tombol Outline (Pelajari Lebih Lanjut) */
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid white;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Container Utama */
+.info-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 10%;
+    background-color: #f9f9f9; /* Background abu-abu tipis */
+    margin-top: -50px; /* Membuat kartu agak 'naik' ke area hero */
+}
+
+/* Styling Kartu */
+.info-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Lingkaran Ikon */
+.icon-circle {
+    background-color: #a3d9a5; /* Hijau muda sesuai gambar */
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    color: #2d7a32;
+    font-size: 1.5rem;
+}
+
+.info-card h3 {
+    color: #2d7a32;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* Visi Section */
+.visi-section {
+    text-align: center;
+    padding: 60px 20%;
+    background-color: white;
+}
+
+.large-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.visi-section h2 {
+    color: #2d7a32;
+    margin-bottom: 15px;
+}
+
+.visi-section p {
+    color: #444;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Styling Kartu Misi */
+.misi-card {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    border: 1px solid #eee; /* Border halus sesuai gambar */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    text-align: left;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.misi-card:hover {
+    border-color: #a3d9a5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.misi-card i {
+    color: #2d7a32;
+    font-size: 1.2rem;
+}
+
+/* Slogan Banner Hijau Muda */
+.slogan-banner {
+    background-color: #a3d9a5; /* Warna hijau muda pastel */
+    color: #2d7a32;
+}
+
+.slogan-banner h2 {
+    font-size: 2rem;
+    font-style: italic;
+}
+
+.icon-star {
+    font-size: 2rem;
+    color: #2d7a32;
+}
+
+/* Footer Styling */
+.footer-section {
+    background-color: #2d7a32; /* Hijau tua sesuai branding */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* HALAMAN REGISTER */
+.border-success-subtle {
+    border-color: #c8e6c9 !important;
+}
+
+.form-control:focus {
+    border-color: #2d7a32;
+    box-shadow: 0 0 0 0.25rem rgba(45, 122, 50, 0.25);
+}
+
+.text-success {
+    color: #2d7a32 !important;
+}
+
+/* Sidebar Wali */
+.sidebar-wali {
+    width: 260px;
+    min-height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #eee;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.sidebar-header {
+    padding: 24px 16px;
+}
+
+/* Menu */
+.sidebar-menu {
+    padding: 0 16px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.menu-item i {
+    width: 20px;
+    text-align: center;
+    color: #555;
+}
+
+/* Hover */
+.menu-item:hover {
+    background-color: #e9f5ee;
+    color: #2e7d32;
+}
+
+/* Active */
+.menu-item.active {
+    background-color: #2e7d32;
+    color: #ffffff;
+}
+
+.menu-item.active i {
+    color: #ffffff;
+}
+
+/* Footer */
+.sidebar-footer {
+    padding: 16px;
+}
+
+.main-content {
+    margin-left: 260px;
+    padding: 30px;
+}
